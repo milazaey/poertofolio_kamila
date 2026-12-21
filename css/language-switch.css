@@ -1,0 +1,56 @@
+/* Language selector for the portfolio navbar */
+.language-switch-item {
+  display: flex;
+  align-items: center;
+  margin-left: 10px;
+}
+
+.language-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  white-space: nowrap;
+}
+
+.language-switch__button {
+  appearance: none;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  line-height: 1.5;
+  opacity: .72;
+  padding: 5px 3px;
+  transition: color .2s ease, opacity .2s ease, border-color .2s ease;
+}
+
+.language-switch__button:hover,
+.language-switch__button:focus-visible {
+  color: #D6A24A;
+  opacity: 1;
+  outline: none;
+}
+
+.language-switch__button.is-active {
+  border-bottom-color: #D6A24A;
+  color: #D6A24A;
+  opacity: 1;
+}
+
+.language-switch__separator {
+  color: currentColor;
+  font-size: 11px;
+  opacity: .45;
+}
+
+@media (max-width: 991.98px) {
+  .language-switch-item {
+    justify-content: flex-start;
+    margin: 3px 0 10px;
+  }
+}
