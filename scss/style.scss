@@ -2381,40 +2381,143 @@ a,
 	}
 }
 
-// Muted photographic inner-page header
+// Dark earthy editorial banner for About, Skills, and Projects.
+// Desktop navbar overlays the top of this section, so content is centered
+// in the visible region below the navbar.
 .hero-wrap.page-header {
-	background-color: $cream !important;
-	height: 380px !important;
-	min-height: 380px !important;
+	position: relative !important;
+	isolation: isolate;
+	overflow: hidden;
+	height: 300px !important;
+	min-height: 300px !important;
+	background-color: #633B2D !important;
+	background-image:
+		radial-gradient(ellipse at 12% 88%, rgba($ochre, .25) 0%, rgba($ochre, 0) 36%),
+		radial-gradient(ellipse at 88% 12%, rgba($ivory, .10) 0%, rgba($ivory, 0) 33%),
+		linear-gradient(118deg, #493027 0%, #8F482F 52%, #633B2D 100%) !important;
+	background-size: cover !important;
+	background-position: center !important;
 
-	.overlay {
-		background: $cream !important;
-		opacity: .78 !important;
+	&::before {
+		content: "";
+		position: absolute;
+		z-index: 0;
+		width: 340px;
+		height: 340px;
+		top: -215px;
+		right: 8%;
+		border: 1px solid rgba($ivory, .22);
+		border-radius: 50%;
+		box-shadow: 0 0 0 24px rgba($ivory, .045), 0 0 0 48px rgba($ivory, .025);
+		pointer-events: none;
+	}
+
+	&::after {
+		content: "";
+		position: absolute;
+		z-index: 0;
+		width: 280px;
+		height: 190px;
+		left: -115px;
+		bottom: -132px;
+		border-radius: 50%;
+		background: rgba($ochre, .24);
+		filter: blur(3px);
+		pointer-events: none;
+	}
+
+	>.overlay {
+		display: none !important;
+		opacity: 0 !important;
+	}
+
+	>.container {
+		position: relative;
+		z-index: 1;
+		box-sizing: border-box;
+		height: 100%;
+		display: flex;
+		align-items: center;
+		padding-top: 70px;
 	}
 
 	.slider-text.js-fullheight {
-		height: 380px !important;
-		min-height: 380px !important;
+		display: flex;
+		align-items: center !important;
+		justify-content: center !important;
+		width: 100%;
+		height: 100% !important;
+		min-height: 0 !important;
+		margin: 0;
 	}
 
-	.slider-text {
-		align-items: center !important;
+	.ftco-animate {
+		width: 100%;
+		padding: 0 !important;
+		margin: 0 !important;
 	}
 
 	.bread {
-		color: $ink !important;
-		font-size: 64px;
+		color: $ivory !important;
+		font-size: clamp(40px, 4.8vw, 58px);
+		line-height: 1.08;
+		font-weight: 800;
+		letter-spacing: -.035em;
+		margin-bottom: 12px !important;
+		text-shadow: 0 2px 18px rgba(35, 20, 15, .12);
+		text-align: center !important;
+
+		&::after {
+			content: "";
+			display: block;
+			width: 38px;
+			height: 3px;
+			margin: 15px auto 0;
+			border-radius: 99px;
+			background: $ochre;
+		}
 	}
 
 	.breadcrumbs,
 	.breadcrumbs span,
 	.breadcrumbs a {
-		color: $muted !important;
+		color: #F3D7AE !important;
+		font-size: 10px;
+		font-weight: 700;
+		letter-spacing: 2.8px;
+		line-height: 1.6;
+		text-align: center !important;
 	}
 
-	.ftco-animate {
-		padding-bottom: 0 !important;
-		margin-bottom: 0 !important;
+	.breadcrumbs {
+		margin: 0;
+	}
+}
+
+@media (max-width: 767px) {
+	.hero-wrap.page-header {
+		height: 230px !important;
+		min-height: 230px !important;
+
+		>.container {
+			padding-top: 0;
+		}
+
+		.slider-text.js-fullheight {
+			height: 100% !important;
+			min-height: 0 !important;
+		}
+
+		.bread {
+			font-size: 40px;
+		}
+
+		&::before {
+			width: 250px;
+			height: 250px;
+			right: -145px;
+			top: -165px;
+		}
 	}
 }
 
@@ -2591,5 +2694,75 @@ a,
 	.ftco-navbar-light,
 	.ftco-navbar-light.scrolled {
 		background: $cream !important;
+	}
+}
+
+// =========================================================
+// Consistent interaction polish
+// =========================================================
+.btn,
+.btn:focus,
+.btn:active {
+	transition: background-color .25s ease, color .25s ease,
+		border-color .25s ease, box-shadow .25s ease;
+}
+
+// Primary actions: terracotta at rest, ochre on hover.
+a.btn.btn-primary,
+button.btn.btn-primary,
+.btn.btn-primary {
+	background: $terracotta !important;
+	border: 1px solid $terracotta !important;
+	color: $ivory !important;
+
+	&:hover,
+	&:focus {
+		background: $ochre !important;
+		border-color: $ochre !important;
+		color: $ink !important;
+	}
+}
+
+// Secondary outline action: View My Work.
+a.btn.btn-white.btn-outline-white,
+.btn.btn-white.btn-outline-white {
+	background: transparent !important;
+	border: 1px solid $terracotta !important;
+	color: $terracotta !important;
+
+	&:hover,
+	&:focus {
+		background: $ochre !important;
+		border-color: $ochre !important;
+		color: $ink !important;
+	}
+}
+
+// Footer button shares the espresso footer surface until hovered.
+.ftco-footer .ftco-footer-widget a.btn.btn-primary {
+	background: transparent !important;
+	border: 1px solid $ochre !important;
+	color: $ivory !important;
+
+	&:hover,
+	&:focus {
+		background: $ochre !important;
+		border-color: $ochre !important;
+		color: $ink !important;
+	}
+}
+
+.additional-resume {
+	margin-top: 3rem;
+	padding-bottom: 1rem;
+
+	.resume-wrap {
+		height: calc(100% - 30px);
+	}
+}
+
+@media (max-width: 767px) {
+	.additional-resume {
+		margin-top: 2rem;
 	}
 }

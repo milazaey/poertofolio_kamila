@@ -14047,42 +14047,147 @@ a:focus {
   color: var(--color-espresso) !important;
 }
 
-/* Compact inner-page hero headers.
-   The photo remains visible under a warm cream overlay. */
+/* Dark earthy editorial banner for About, Skills, and Projects.
+   The desktop navbar overlays the top of this section, so content is centered
+   in the visible region below the navbar. */
 .hero-wrap.page-header {
-  background-color: var(--color-cream) !important;
-  height: 380px !important;
-  min-height: 380px !important;
+  position: relative !important;
+  isolation: isolate;
+  overflow: hidden;
+  height: 300px !important;
+  min-height: 300px !important;
+  background-color: #633B2D !important;
+  background-image:
+    radial-gradient(ellipse at 12% 88%, rgba(214, 162, 74, 0.25) 0%, rgba(214, 162, 74, 0) 36%),
+    radial-gradient(ellipse at 88% 12%, rgba(255, 251, 245, 0.10) 0%, rgba(255, 251, 245, 0) 33%),
+    linear-gradient(118deg, #493027 0%, #8F482F 52%, #633B2D 100%) !important;
+  background-size: cover !important;
+  background-position: center !important;
+}
+
+.hero-wrap.page-header::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  width: 340px;
+  height: 340px;
+  top: -215px;
+  right: 8%;
+  border: 1px solid rgba(255, 251, 245, 0.22);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 24px rgba(255, 251, 245, 0.045),
+    0 0 0 48px rgba(255, 251, 245, 0.025);
+  pointer-events: none;
+}
+
+.hero-wrap.page-header::after {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  width: 280px;
+  height: 190px;
+  left: -115px;
+  bottom: -132px;
+  border-radius: 50%;
+  background: rgba(214, 162, 74, 0.24);
+  filter: blur(3px);
+  pointer-events: none;
+}
+
+.hero-wrap.page-header>.overlay {
+  display: none !important;
+  opacity: 0 !important;
+}
+
+.hero-wrap.page-header>.container {
+  position: relative;
+  z-index: 1;
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  padding-top: 70px;
 }
 
 .hero-wrap.page-header .slider-text.js-fullheight {
-  height: 380px !important;
-  min-height: 380px !important;
-}
-
-.hero-wrap.page-header .overlay {
-  background: var(--color-cream) !important;
-  opacity: 0.78 !important;
-}
-
-.hero-wrap.page-header .slider-text {
+  display: flex;
   align-items: center !important;
+  justify-content: center !important;
+  width: 100%;
+  height: 100% !important;
+  min-height: 0 !important;
+  margin: 0;
+}
+
+.hero-wrap.page-header .ftco-animate {
+  width: 100%;
+  padding: 0 !important;
+  margin: 0 !important;
 }
 
 .hero-wrap.page-header .bread {
-  color: var(--color-espresso) !important;
-  font-size: 64px;
+  color: #FFFBF5 !important;
+  font-size: clamp(40px, 4.8vw, 58px);
+  line-height: 1.08;
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  margin-bottom: 12px !important;
+  text-shadow: 0 2px 18px rgba(35, 20, 15, 0.12);
+  text-align: center !important;
+}
+
+/*  garis kuning */
+.hero-wrap.page-header .bread::after {
+  content: "";
+  display: block;
+  width: 100px;
+  height: 3px;
+  margin: 6px auto 0;
+  border-radius: 99px;
+  background: #D6A24A;
 }
 
 .hero-wrap.page-header .breadcrumbs,
 .hero-wrap.page-header .breadcrumbs span,
 .hero-wrap.page-header .breadcrumbs a {
-  color: var(--color-muted) !important;
+  color: #F3D7AE !important;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2.8px;
+  line-height: 1.6;
+  text-align: center !important;
 }
 
-.hero-wrap.page-header .ftco-animate {
-  padding-bottom: 0 !important;
-  margin-bottom: 0 !important;
+.hero-wrap.page-header .breadcrumbs {
+  margin: 0;
+}
+
+@media (max-width: 767px) {
+  .hero-wrap.page-header {
+    height: 230px !important;
+    min-height: 230px !important;
+  }
+
+  .hero-wrap.page-header>.container {
+    padding-top: 0;
+  }
+
+  .hero-wrap.page-header .slider-text.js-fullheight {
+    height: 100% !important;
+    min-height: 0 !important;
+  }
+
+  .hero-wrap.page-header .bread {
+    font-size: 40px;
+  }
+
+  .hero-wrap.page-header::before {
+    width: 250px;
+    height: 250px;
+    right: -145px;
+    top: -165px;
+  }
 }
 
 /* Home hero typography */
@@ -14281,5 +14386,90 @@ a:focus {
   .ftco-navbar-light,
   .ftco-navbar-light.scrolled {
     background: var(--color-cream) !important;
+  }
+}
+
+/* =========================================================
+   KAMILA PORTFOLIO | CONSISTENT INTERACTION POLISH
+   Buttons: terracotta at rest, ochre on hover.
+   ========================================================= */
+
+.btn,
+.btn:focus,
+.btn:active {
+  transition: background-color .25s ease, color .25s ease,
+    border-color .25s ease, box-shadow .25s ease;
+}
+
+/* Primary actions: About Me, Explore My Skills, Download CV, etc. */
+a.btn.btn-primary,
+button.btn.btn-primary,
+.btn.btn-primary,
+.ftco-footer .ftco-footer-widget a.btn.btn-primary {
+  background: var(--color-terracotta) !important;
+  border: 1px solid var(--color-terracotta) !important;
+  color: var(--color-ivory) !important;
+}
+
+a.btn.btn-primary:hover,
+a.btn.btn-primary:focus,
+button.btn.btn-primary:hover,
+button.btn.btn-primary:focus,
+.btn.btn-primary:hover,
+.btn.btn-primary:focus {
+  background: var(--color-ochre) !important;
+  border-color: var(--color-ochre) !important;
+  color: var(--color-espresso) !important;
+}
+
+/* Secondary outline action: View My Work */
+a.btn.btn-white.btn-outline-white,
+.btn.btn-white.btn-outline-white {
+  background: transparent !important;
+  border: 1px solid var(--color-terracotta) !important;
+  color: var(--color-terracotta) !important;
+}
+
+a.btn.btn-white.btn-outline-white:hover,
+a.btn.btn-white.btn-outline-white:focus,
+.btn.btn-white.btn-outline-white:hover,
+.btn.btn-white.btn-outline-white:focus {
+  background: var(--color-ochre) !important;
+  border-color: var(--color-ochre) !important;
+  color: var(--color-espresso) !important;
+}
+
+/* Footer CTA rests in the footer's espresso surface, then lights up on hover. */
+.ftco-footer .ftco-footer-widget a.btn.btn-primary,
+.ftco-footer .ftco-footer-widget a.btn.btn-primary:visited {
+  background: transparent !important;
+  border: 1px solid var(--color-ochre) !important;
+  color: var(--color-ivory) !important;
+}
+
+.ftco-footer .ftco-footer-widget a.btn.btn-primary:hover,
+.ftco-footer .ftco-footer-widget a.btn.btn-primary:focus {
+  background: var(--color-ochre) !important;
+  border-color: var(--color-ochre) !important;
+  color: var(--color-espresso) !important;
+}
+
+/* Give the additional About cards the same contained, balanced grid as Resume. */
+.additional-resume {
+  margin-top: 3rem;
+  padding-bottom: 1rem;
+}
+
+.additional-resume .resume-wrap {
+  height: calc(100% - 30px);
+}
+
+.additional-resume .heading-section h1.big {
+  color: #E2D3C1 !important;
+}
+
+@media (max-width: 767px) {
+  .additional-resume {
+    margin-top: 2rem;
   }
 }
