@@ -22,6 +22,7 @@
   <link href="css/style.css" rel="stylesheet" />
   <link href="css/language-switch.css" rel="stylesheet" />
   <link href="css/skills-tools.css?v=2" rel="stylesheet" />
+  <link href="css/portfolio-cards.css" rel="stylesheet" />
 </head>
 
 <body>
@@ -74,25 +75,25 @@
               operations, and video production.</p>
           </div>
         </div>
-        <div class="row">
-          <div class="col-md-4 d-flex ftco-animate">
-            <div class="resume-wrap w-100">
+        <div class="portfolio-card-grid portfolio-card-grid--three">
+          <div class="portfolio-card-grid__item ftco-animate">
+            <div class="resume-wrap portfolio-card w-100">
               <h2 data-i18n="skills.content.title">Content Creation</h2>
               <p class="mt-4" data-i18n-html="skills.content.list">Content ideation<br />Content planning<br />Creative
                 concepts<br />Copywriting and
                 captions<br />Visual storytelling<br />Content adaptation</p>
             </div>
           </div>
-          <div class="col-md-4 d-flex ftco-animate">
-            <div class="resume-wrap w-100">
+          <div class="portfolio-card-grid__item ftco-animate">
+            <div class="resume-wrap portfolio-card w-100">
               <h2 data-i18n="skills.social.title">Social Media Management</h2>
               <p class="mt-4" data-i18n-html="skills.social.list">Account management<br />Content
                 calendars<br />Scheduling and publishing<br />Audience
                 engagement<br />SEO / SMO fundamentals<br />Performance monitoring</p>
             </div>
           </div>
-          <div class="col-md-4 d-flex ftco-animate">
-            <div class="resume-wrap w-100">
+          <div class="portfolio-card-grid__item ftco-animate">
+            <div class="resume-wrap portfolio-card w-100">
               <h2 data-i18n="skills.video.title">Video Editing</h2>
               <p class="mt-4" data-i18n-html="skills.video.list">Video cutting and assembly<br />Short-form video
                 editing<br />Transitions and pacing<br />Audio
@@ -115,7 +116,7 @@
 
         <div class="tools-grid">
           <!-- Software currently used -->
-          <article class="tools-panel tools-panel--software ftco-animate">
+          <article class="tools-panel portfolio-card tools-panel--software ftco-animate">
             <div class="tools-panel__heading">
               <div>
                 <span class="tools-panel__eyebrow" data-i18n="skills.tools.software.eyebrow">SOFTWARE</span>
@@ -140,7 +141,7 @@
           </article>
 
           <!-- Social platforms -->
-          <article class="tools-panel tools-panel--platforms ftco-animate">
+          <article class="tools-panel portfolio-card tools-panel--platforms ftco-animate">
             <div class="tools-panel__heading">
               <div>
                 <span class="tools-panel__eyebrow" data-i18n="skills.tools.platforms.eyebrow">PUBLISHING CHANNELS</span>
@@ -195,7 +196,7 @@
           </article>
 
           <!-- Planning and trend research currently used -->
-          <article class="tools-panel ftco-animate">
+          <article class="tools-panel portfolio-card ftco-animate">
             <div class="tools-panel__heading">
               <div>
                 <span class="tools-panel__eyebrow" data-i18n="skills.tools.planning.eyebrow">WORKFLOW</span>
@@ -233,7 +234,7 @@
           </article>
 
           <!-- Social analytics tools to learn; explicitly not presented as current skills -->
-          <article class="tools-panel ftco-animate">
+          <article class="tools-panel portfolio-card ftco-animate">
             <div class="tools-panel__heading">
               <div>
                 <span class="tools-panel__eyebrow" data-i18n="skills.tools.socialAnalytics.eyebrow">SOCIAL
@@ -284,7 +285,7 @@
           </article>
 
           <!-- Website and SEO analytics to learn -->
-          <article class="tools-panel ftco-animate">
+          <article class="tools-panel portfolio-card ftco-animate">
             <div class="tools-panel__heading">
               <div>
                 <span class="tools-panel__eyebrow" data-i18n="skills.tools.webAnalytics.eyebrow">WEB &amp; SEO</span>
@@ -340,9 +341,9 @@
               and digital workflow.</p>
           </div>
         </div>
-        <div class="row justify-content-center">
-          <div class="col-md-8 d-flex ftco-animate">
-            <div class="resume-wrap w-100">
+        <div class="portfolio-card-grid portfolio-card-grid--certification">
+          <div class="portfolio-card-grid__item ftco-animate">
+            <div class="resume-wrap portfolio-card w-100">
               <span class="date">2026</span>
               <h2>DaVinci Resolve Beginner Training</h2>
               <span class="position" data-i18n="skills.certifications.provider">Blackmagic Design · Certificate of
@@ -352,7 +353,30 @@
                 the editing workspace and post-production workflow.</p>
             </div>
           </div>
-          <!-- Duplicate the card above when adding another verified certificate or training record. -->
+
+          <div class="portfolio-card-grid__item ftco-animate">
+            <div class="resume-wrap portfolio-card w-100">
+              <span class="date">2026</span>
+              <h2 data-i18n="skills.certifications.editing.title">DaVinci Resolve Editing Training</h2>
+              <span class="position" data-i18n="skills.certifications.editing.provider">Blackmagic Design ·
+                Training</span>
+              <p class="mt-4" data-i18n="skills.certifications.editing.description">Training focused on video editing
+                workflows in DaVinci Resolve, including timeline editing, trimming, transitions, and project delivery.
+              </p>
+            </div>
+          </div>
+
+          <div class="portfolio-card-grid__item ftco-animate">
+            <div class="resume-wrap portfolio-card w-100">
+              <span class="date">2026</span>
+              <h2 data-i18n="skills.certifications.colorist.title">DaVinci Resolve Colorist Training</h2>
+              <span class="position" data-i18n="skills.certifications.colorist.provider">Blackmagic Design ·
+                Training</span>
+              <p class="mt-4" data-i18n="skills.certifications.colorist.description">Training focused on color
+                correction and grading in DaVinci Resolve, including color adjustments, shot matching, and refining the
+                visual look.</p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
