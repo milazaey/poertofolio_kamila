@@ -22,6 +22,7 @@
   <link href="css/style.css" rel="stylesheet" />
   <link href="css/language-switch.css" rel="stylesheet" />
   <link href="css/portfolio-cards.css" rel="stylesheet" />
+  <link href="css/projects-pages.css" rel="stylesheet" />
 </head>
 
 <body>
@@ -64,67 +65,21 @@
         </div>
       </div>
     </section>
-    <section class="ftco-section ftco-project">
+    <section class="ftco-section ftco-project projects-section">
       <div class="container">
-        <div class="row justify-content-center pb-5">
+        <div class="row justify-content-center pb-4">
           <div class="col-md-10 heading-section text-center ftco-animate">
             <h1 class="big big-2" data-i18n="projects.section.big">Projects</h1>
-            <h2 class="mb-4" data-i18n="projects.section.title">Selected Works</h2>
-            <p data-i18n="projects.section.description">A selection of content, social media account work, and
-              affiliate-related projects.</p>
+            <h2 class="mb-4" data-i18n="projects.section.title">Selected Projects</h2>
+            <p data-i18n="projects.section.description">A selection of collaborative projects in digital marketing,
+              e-commerce development, and video production.</p>
           </div>
         </div>
-        <div class="portfolio-card-grid">
-          <div class="portfolio-card-grid__item portfolio-card portfolio-project-card">
-            <div class="project img ftco-animate d-flex justify-content-center align-items-center"
-              style="background-image: url(images/project-4.jpg);">
-              <div class="overlay"></div>
-              <div class="text text-center p-4">
-                <h3 data-i18n="projects.content.title">Content Creation</h3><span
-                  data-i18n="projects.content.tagline">Ideas · Visuals · Captions</span>
-              </div>
-            </div>
-            <p class="portfolio-project-card__description" data-i18n="projects.content.description">Show selected posts,
-              campaign assets, captions, and the creative process behind the content.
-            </p>
-          </div>
-          <div class="portfolio-card-grid__item portfolio-card portfolio-project-card">
-            <div class="project img ftco-animate d-flex justify-content-center align-items-center"
-              style="background-image: url(images/project-5.jpg);">
-              <div class="overlay"></div>
-              <div class="text text-center p-4">
-                <h3 data-i18n="projects.social.title">Social Media Management</h3><span
-                  data-i18n="projects.social.tagline">Accounts · Planning · Insights</span>
-              </div>
-            </div>
-            <p class="portfolio-project-card__description" data-i18n="projects.social.description">Show accounts you
-              manage, your role, content calendars, account approach, and available
-              performance insights.</p>
-          </div>
-          <div class="portfolio-card-grid__item portfolio-card portfolio-project-card">
-            <div class="project img ftco-animate d-flex justify-content-center align-items-center"
-              style="background-image: url(images/project-1.jpg);">
-              <div class="overlay"></div>
-              <div class="text text-center p-4">
-                <h3 data-i18n="projects.affiliate.title">Affiliate Content</h3><span
-                  data-i18n="projects.affiliate.tagline">Product Content · Promotion</span>
-              </div>
-            </div>
-            <p class="portfolio-project-card__description" data-i18n="projects.affiliate.description">Show
-              product-focused videos or posts, the content format, promotional approach, and results
-              when available.</p>
-          </div>
+        <div class="projects-instruction text-center" data-i18n="projects.section.hint">
+          Select a project card to explore its overview, team activities, documentation, and supporting links.
         </div>
-        <div class="row justify-content-center mt-5">
-          <div class="col-md-9 text-center heading-section ftco-animate">
-            <h2 class="mb-3" data-i18n="projects.case.title">How to read each case study</h2>
-            <p data-i18n="projects.case.description">For each account or project, explain the objective, platform, your
-              role, the content you created, the
-              workflow or strategy, and measurable results when you have reliable data.</p>
-            <p class="text-muted" data-i18n-html="projects.case.note"><small>Note: The images above are sample images
-                from the Clark template. Replace them
-                with your own work before publishing.</small></p>
-          </div>
+        <div id="projects-grid" class="projects-grid" aria-live="polite">
+          <div class="project-grid-loading">Loading projects...</div>
         </div>
       </div>
     </section>
@@ -192,6 +147,7 @@
   <script src="js/scrollax.min.js"></script>
   <script src="js/main.js"></script>
   <script src="js/translations.js"></script>
+  <script src="js/project-details.js"></script>
 </body>
 
 </html>
