@@ -10,7 +10,8 @@
         cemmilz: {
             id: "cemmilz",
             period: "2025 · Proyek Perkuliahan",
-            logo: "images/projects/cemmilz/logocemilz.png",
+            logo: "images/projects/logocemmilz.png",
+            logoAlternates: ["images/projects/cemmilz/logocemmilz.png"],
             photos: [],
             links: [
                 { label: "Laporan Proyek Cemmilz (PDF)", labelEn: "Cemmilz Project Report (PDF)", url: "" }
@@ -49,7 +50,8 @@
         toktok: {
             id: "toktok",
             period: "Sep – Nov 2026 · Proyek Perkuliahan",
-            logo: "images/projects/toktok/logotoktok.png",
+            logo: "images/projects/logotoktok.png",
+            logoAlternates: ["images/projects/toktok/logotoktok.png"],
             photos: [],
             links: [
                 { label: "Laporan Proyek TokTok Bumbu Dapur (PDF)", labelEn: "TokTok Bumbu Dapur Project Report (PDF)", url: "" }
@@ -88,7 +90,8 @@
         promosiprodi: {
             id: "promosiprodi",
             period: "Proyek Perkuliahan",
-            logo: "images/projects/promosiprodi/logoprodi.png",
+            logo: "images/projects/logoprodi.png",
+            logoAlternates: ["images/projects/promosiprodi/logoprodi.png"],
             photos: [],
             links: [
                 { label: "Video Promosi Program Studi (YouTube)", labelEn: "Study Program Promotional Video (YouTube)", url: "" }
@@ -179,6 +182,48 @@
         return /^https?:\/\//i.test(String(value || "").trim());
     }
 
+    // Try the flat folder paths supplied for this portfolio first, then the nested-folder paths.
+    function logoCandidates(project) {
+        const candidates = [project.logo].concat(project.logoAlternates || []);
+        return Array.from(new Set(candidates.filter(function (path) {
+            return typeof path === "string" && path.trim().length > 0;
+        })));
+    }
+
+    function logoImageMarkup(project, title, className) {
+        const candidates = logoCandidates(project);
+        const firstPath = candidates[0] || "";
+        return `<img class="${className}" src="${escapeHtml(firstPath)}" data-logo-candidates="${escapeHtml(JSON.stringify(candidates))}" alt="${escapeHtml(title)} logo" loading="lazy" decoding="async" />`;
+    }
+
+    function attachLogoFallbacks(root, selector) {
+        if (!root) return;
+        root.querySelectorAll(selector).forEach(function (image) {
+            let candidates = [];
+            try {
+                candidates = JSON.parse(image.getAttribute("data-logo-candidates") || "[]");
+            } catch (error) {
+                candidates = [];
+            }
+
+            const current = image.getAttribute("src");
+            let nextIndex = Math.max(1, candidates.indexOf(current) + 1);
+
+            function tryNextPath() {
+                if (nextIndex < candidates.length) {
+                    image.src = candidates[nextIndex++];
+                    return;
+                }
+                image.style.display = "none";
+                if (image.parentElement) image.parentElement.classList.add("is-placeholder");
+            }
+
+            image.addEventListener("error", tryNextPath);
+            // Covers a cached failed image whose error event happened before the listener attached.
+            if (image.complete && image.naturalWidth === 0) tryNextPath();
+        });
+    }
+
     function renderCards(language) {
         const grid = document.getElementById("projects-grid");
         if (!grid) return;
@@ -191,7 +236,7 @@
         <a class="project-entry-card" href="${projectUrl(id, language)}" aria-label="${escapeHtml(label.view)}: ${escapeHtml(content.title)}">
           <div class="project-entry-card__top">
             <span class="project-entry-card__logo-wrap">
-              <img class="project-entry-card__logo" src="${escapeHtml(project.logo)}" alt="${escapeHtml(content.title)} logo" loading="lazy" />
+              ${logoImageMarkup(project, content.title, "project-entry-card__logo")}
               <span class="project-entry-card__logo-fallback" aria-hidden="true">${escapeHtml(content.title.slice(0, 1))}</span>
             </span>
             <span class="project-entry-card__category">${escapeHtml(content.category)}</span>
@@ -206,12 +251,7 @@
         </a>`;
         }).join("");
 
-        grid.querySelectorAll(".project-entry-card__logo").forEach(function (image) {
-            image.addEventListener("error", function () {
-                image.style.display = "none";
-                image.parentElement.classList.add("is-placeholder");
-            }, { once: true });
-        });
+        attachLogoFallbacks(grid, ".project-entry-card__logo");
     }
 
     function renderGallery(project, content, id, label) {
@@ -265,7 +305,7 @@
         document.getElementById("project-period").textContent = project.period || "";
 
         const logoBlock = `<div class="project-detail-brand">
-      <span class="project-detail-brand__logo"><img src="${escapeHtml(project.logo)}" alt="${escapeHtml(content.title)} logo" /></span>
+      <span class="project-detail-brand__logo">${logoImageMarkup(project, content.title, "project-detail-brand__image")}</span>
       <div><span class="project-detail-kicker">${escapeHtml(content.category)}</span><h2>${escapeHtml(content.title)}</h2><p>${escapeHtml(project.period || "")}</p></div>
     </div>`;
         const activities = content.activities.map(function (item) { return `<li>${escapeHtml(item)}</li>`; }).join("");
@@ -285,9 +325,7 @@
         </aside>
       </div>`;
 
-        root.querySelectorAll(".project-detail-brand__logo img").forEach(function (image) {
-            image.addEventListener("error", function () { image.style.display = "none"; image.parentElement.classList.add("is-placeholder"); }, { once: true });
-        });
+        attachLogoFallbacks(root, ".project-detail-brand__image");
         root.querySelectorAll(".project-gallery__item img").forEach(function (image) {
             image.addEventListener("error", function () { image.style.display = "none"; image.parentElement.classList.add("is-placeholder"); }, { once: true });
             image.addEventListener("load", function () { image.parentElement.classList.add("has-image"); }, { once: true });
@@ -300,3 +338,6 @@
     });
     render(currentLanguage());
 })();
+
+
+
