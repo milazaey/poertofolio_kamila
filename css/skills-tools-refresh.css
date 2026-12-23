@@ -1,0 +1,653 @@
+/*
+ * Kamila Portfolio | Skills tools and training cards refresh
+ * Load after skills-tools.css, portfolio-cards.css and typography-clarity.css.
+ */
+
+/* Tools and platforms: five balanced panels. */
+.skills-tools-section .tools-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 22px;
+}
+
+.skills-tools-section .tools-panel {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 0;
+    min-height: 252px;
+    height: 100%;
+    margin: 0;
+    padding: 27px 25px;
+    background: #FFFBF5;
+    border: 1px solid #E5D8C9;
+    border-radius: 16px;
+    box-shadow: 0 10px 26px rgba(59, 43, 36, .055);
+}
+
+.skills-tools-section .tools-panel__heading {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 14px;
+    margin: 0 0 20px;
+}
+
+.skills-tools-section .tools-panel__eyebrow {
+    display: block;
+    margin: 0 0 7px;
+    color: #92745E;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .13em;
+    line-height: 1.5;
+    text-transform: uppercase;
+}
+
+.skills-tools-section .tools-panel__heading h3 {
+    margin: 0;
+    color: #3B2B24;
+    font-size: 20px;
+    font-weight: 650;
+    line-height: 1.35;
+}
+
+.skills-tools-section .tools-stack {
+    display: grid;
+    align-content: center;
+    gap: 11px;
+    margin: auto 0;
+}
+
+.skills-tools-section .tools-item {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 13px;
+    min-width: 0;
+    min-height: 60px;
+    padding: 10px 14px;
+    color: #3B2B24 !important;
+    text-decoration: none !important;
+    background: #FFFDFC;
+    border: 1px solid #E8DED2;
+    border-radius: 12px;
+    transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease, background .2s ease;
+}
+
+.skills-tools-section .tools-item:hover,
+.skills-tools-section .tools-item:focus-visible {
+    color: #3B2B24 !important;
+    background: #FFFBF5;
+    border-color: #A84D31;
+    box-shadow: 0 7px 18px rgba(59, 43, 36, .07);
+    transform: translateY(-2px);
+    outline: none;
+}
+
+.skills-tools-section .tools-item__logo,
+.skills-tools-section .tools-platform__logo {
+    display: inline-flex;
+    flex: 0 0 38px;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    overflow: hidden;
+    background: #F4EEE7;
+    border-radius: 10px;
+}
+
+.skills-tools-section .tools-item__logo img,
+.skills-tools-section .tools-platform__logo img {
+    display: block;
+    width: 26px;
+    height: 26px;
+    max-width: 26px;
+    max-height: 26px;
+    object-fit: contain;
+}
+
+.skills-tools-section .tools-item__text {
+    display: flex;
+    align-items: center;
+    min-width: 0;
+}
+
+.skills-tools-section .tools-item__text strong {
+    display: block;
+    color: #3B2B24;
+    font-size: 15px;
+    font-weight: 650;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+}
+
+.skills-tools-section .tools-item__text small,
+.skills-tools-section .tools-item__external,
+.skills-tools-section .tools-status,
+.skills-tools-section .tools-panel__description,
+.skills-tools-section .tools-footnote {
+    display: none !important;
+}
+
+.skills-tools-section .tools-platform-list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-content: center;
+    gap: 10px;
+    margin: auto 0;
+}
+
+.skills-tools-section .tools-platform {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 9px;
+    min-width: 0;
+    min-height: 52px;
+    padding: 9px 10px;
+    color: #3B2B24 !important;
+    font-size: 14px;
+    font-weight: 650;
+    line-height: 1.35;
+    text-decoration: none !important;
+    background: #FFFDFC;
+    border: 1px solid #E8DED2;
+    border-radius: 11px;
+    transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease;
+}
+
+.skills-tools-section .tools-platform:hover,
+.skills-tools-section .tools-platform:focus-visible {
+    color: #3B2B24 !important;
+    border-color: #A84D31;
+    box-shadow: 0 7px 18px rgba(59, 43, 36, .07);
+    transform: translateY(-2px);
+    outline: none;
+}
+
+.skills-tools-section .tools-platform__logo {
+    flex-basis: 31px;
+    width: 31px;
+    height: 31px;
+    border-radius: 8px;
+}
+
+.skills-tools-section .tools-platform__logo img {
+    width: 21px;
+    height: 21px;
+    max-width: 21px;
+    max-height: 21px;
+}
+
+/* Keep the fifth panel centred instead of leaving it stranded on the left. */
+.skills-tools-section .tools-panel--web-analytics {
+    grid-column: 1 / -1;
+    width: calc(50% - 11px);
+    justify-self: center;
+}
+
+/* Certification and training cards behave like the project cards. */
+.portfolio-card-grid--certification {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 22px;
+}
+
+.portfolio-card-grid--certification .portfolio-card-grid__item {
+    display: flex;
+    min-width: 0;
+}
+
+.training-card {
+    position: relative;
+    display: flex !important;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    min-width: 0;
+    min-height: 220px;
+    padding: 27px 25px 62px !important;
+    color: #51443C !important;
+    text-decoration: none !important;
+    background: #FFFBF5;
+    border: 1px solid #E5D8C9;
+    border-radius: 16px;
+    box-shadow: 0 10px 26px rgba(59, 43, 36, .055);
+    transition: border-color .22s ease, box-shadow .22s ease, transform .22s ease;
+}
+
+.training-card:hover,
+.training-card:focus-visible {
+    color: #51443C !important;
+    border-color: #A84D31;
+    box-shadow: 0 15px 30px rgba(59, 43, 36, .10);
+    transform: translateY(-4px);
+    outline: none;
+}
+
+.training-card .date {
+    display: inline-block;
+    margin: 0 0 12px;
+    color: #92745E;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.training-card h2 {
+    margin: 0 0 11px;
+    color: #3B2B24;
+    font-size: 20px;
+    font-weight: 650;
+    line-height: 1.4;
+}
+
+.training-card .position {
+    display: block;
+    margin: 0;
+    color: #6F5D51;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.6;
+}
+
+.training-card__hint {
+    position: absolute;
+    right: 19px;
+    bottom: 18px;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 8px 12px;
+    color: #FFFBF5;
+    font-size: 12px;
+    font-weight: 650;
+    line-height: 1.4;
+    background: rgba(59, 43, 36, .94);
+    border: 1px solid rgba(255, 255, 255, .2);
+    border-radius: 9px;
+    opacity: 0;
+    transform: translateY(5px);
+    transition: opacity .2s ease, transform .2s ease;
+    pointer-events: none;
+}
+
+.training-card__hint::after {
+    content: "↗";
+    font-size: 14px;
+    line-height: 1;
+}
+
+.training-card:hover .training-card__hint,
+.training-card:focus-visible .training-card__hint {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Reusable training detail page. */
+.training-detail-section {
+    padding-top: 3rem;
+    padding-bottom: 5.5rem;
+}
+
+.training-detail-topline {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.training-back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: #93452D !important;
+    font-size: 14px;
+    font-weight: 650;
+    text-decoration: none !important;
+}
+
+.training-back-link:hover,
+.training-back-link:focus-visible {
+    color: #713B29 !important;
+    text-decoration: underline !important;
+}
+
+.training-detail-period {
+    color: #6F5D51;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.training-detail-brand {
+    display: flex;
+    align-items: center;
+    gap: 19px;
+    margin-bottom: 23px;
+    padding: 25px 28px;
+    background: #FFFBF5;
+    border: 1px solid #E5D8C9;
+    border-radius: 16px;
+    box-shadow: 0 10px 26px rgba(59, 43, 36, .055);
+}
+
+.training-detail-brand__mark {
+    display: flex;
+    flex: 0 0 66px;
+    align-items: center;
+    justify-content: center;
+    width: 66px;
+    height: 66px;
+    color: #A84D31;
+    font-size: 29px;
+    font-weight: 700;
+    background: #F4EEE7;
+    border: 1px solid #E8DED2;
+    border-radius: 14px;
+}
+
+
+
+/* DaVinci Resolve logo inside the training detail brand block. */
+.training-detail-brand__mark img {
+    display: block;
+    width: 42px;
+    height: 42px;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.training-detail-kicker {
+    display: block;
+    margin-bottom: 5px;
+    color: #A84D31;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+}
+
+.training-detail-brand h2 {
+    margin: 0 0 5px;
+    color: #3B2B24;
+    font-size: 24px;
+    font-weight: 650;
+    line-height: 1.35;
+}
+
+.training-detail-brand p {
+    margin: 0;
+    color: #6F5D51;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.training-detail-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.45fr) minmax(260px, .8fr);
+    align-items: start;
+    gap: 22px;
+}
+
+.training-detail-card {
+    min-width: 0;
+    padding: 27px !important;
+    background: #FFFBF5;
+    border: 1px solid #E5D8C9;
+    border-radius: 16px;
+    box-shadow: 0 10px 26px rgba(59, 43, 36, .045);
+}
+
+.training-detail-card h2 {
+    margin: 0 0 14px;
+    color: #3B2B24;
+    font-size: 20px;
+    font-weight: 650;
+    line-height: 1.4;
+}
+
+.training-detail-card h3 {
+    margin: 23px 0 12px;
+    color: #3B2B24;
+    font-size: 17px;
+    font-weight: 650;
+    line-height: 1.4;
+}
+
+.training-detail-card p {
+    margin: 0;
+    color: #51443C;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.training-topic-list {
+    margin: 0;
+    padding-left: 21px;
+    color: #51443C;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.training-topic-list li + li {
+    margin-top: 7px;
+}
+
+.training-evidence-card {
+    position: sticky;
+    top: 105px;
+}
+
+.training-evidence-card p + p {
+    margin-top: 10px;
+}
+
+.training-certificate-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 17px;
+    padding: 11px 15px;
+    color: #FFFBF5 !important;
+    font-size: 14px;
+    font-weight: 650;
+    text-decoration: none !important;
+    background: #A84D31;
+    border: 1px solid #A84D31;
+    border-radius: 10px;
+    transition: background .2s ease, transform .2s ease;
+}
+
+.training-certificate-link:hover,
+.training-certificate-link:focus-visible {
+    color: #FFFBF5 !important;
+    background: #843C27;
+    transform: translateY(-2px);
+}
+
+.training-certificate-empty {
+    margin-top: 14px;
+    padding: 15px 16px;
+    color: #6F5D51;
+    font-size: 14px;
+    line-height: 1.7;
+    background: #F7F0E8;
+    border: 1px dashed #D9C7B5;
+    border-radius: 11px;
+}
+
+.training-detail-empty {
+    padding: 28px;
+    text-align: center;
+    background: #FFFBF5;
+    border: 1px solid #E5D8C9;
+    border-radius: 16px;
+}
+
+@media (max-width: 991.98px) {
+    .portfolio-card-grid--certification {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .training-detail-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .training-evidence-card {
+        position: static;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .skills-tools-section .tools-grid {
+        grid-template-columns: 1fr;
+        gap: 17px;
+    }
+
+    .skills-tools-section .tools-panel {
+        min-height: 0;
+        padding: 23px 20px;
+    }
+
+    .skills-tools-section .tools-panel--web-analytics {
+        grid-column: auto;
+        width: 100%;
+    }
+
+    .skills-tools-section .tools-platform-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .portfolio-card-grid--certification {
+        grid-template-columns: 1fr;
+        gap: 17px;
+    }
+
+    .training-card {
+        min-height: 190px;
+        padding: 23px 20px 60px !important;
+    }
+
+    .training-card__hint {
+        position: static;
+        align-self: flex-start;
+        margin-top: auto;
+        opacity: 1;
+        transform: none;
+    }
+
+    .training-detail-topline {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .training-detail-brand {
+        align-items: flex-start;
+        gap: 14px;
+        padding: 20px;
+    }
+
+    .training-detail-brand__mark {
+        flex-basis: 52px;
+        width: 52px;
+        height: 52px;
+        font-size: 24px;
+    }
+
+    .training-detail-brand h2 {
+        font-size: 20px;
+    }
+
+    .training-detail-card {
+        padding: 22px !important;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .skills-tools-section .tools-item,
+    .skills-tools-section .tools-platform,
+    .training-card,
+    .training-card__hint,
+    .training-certificate-link {
+        transition: none !important;
+    }
+
+    .skills-tools-section .tools-item:hover,
+    .skills-tools-section .tools-platform:hover,
+    .training-card:hover,
+    .training-certificate-link:hover {
+        transform: none !important;
+    }
+}
+/* FINAL TRAINING GRID FIX: consistent card widths at every breakpoint. */
+.portfolio-card-grid.portfolio-card-grid--certification {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    align-items: stretch !important;
+    justify-items: stretch !important;
+    gap: 22px !important;
+    width: 100% !important;
+}
+
+.portfolio-card-grid--certification > .portfolio-card-grid__item {
+    display: flex !important;
+    grid-column: auto !important;
+    width: auto !important;
+    min-width: 0 !important;
+    max-width: none !important;
+    flex: initial !important;
+    justify-self: stretch !important;
+    margin: 0 !important;
+}
+
+.portfolio-card-grid--certification > .portfolio-card-grid__item > .training-card {
+    display: flex !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: none !important;
+    height: 100% !important;
+    min-height: 220px;
+    box-sizing: border-box;
+}
+
+/* Tablet/narrow desktop: two equal cards, with the third centred at equal width. */
+@media (min-width: 768px) and (max-width: 991.98px) {
+    .portfolio-card-grid.portfolio-card-grid--certification {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        column-gap: 22px !important;
+        row-gap: 22px !important;
+    }
+
+    .portfolio-card-grid--certification > .portfolio-card-grid__item:last-child {
+        grid-column: 1 / -1 !important;
+        width: calc((100% - 22px) / 2) !important;
+        justify-self: center !important;
+    }
+}
+
+/* Mobile: one full-width card per row. */
+@media (max-width: 767.98px) {
+    .portfolio-card-grid.portfolio-card-grid--certification {
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 17px !important;
+    }
+
+    .portfolio-card-grid--certification > .portfolio-card-grid__item,
+    .portfolio-card-grid--certification > .portfolio-card-grid__item:last-child {
+        grid-column: auto !important;
+        width: 100% !important;
+        justify-self: stretch !important;
+    }
+
+    .portfolio-card-grid--certification > .portfolio-card-grid__item > .training-card {
+        min-height: 190px;
+    }
+}
