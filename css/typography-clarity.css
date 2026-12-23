@@ -1,0 +1,366 @@
+/*
+ * Kamila Portfolio | Typography and readability refresh
+ * Loaded after the template and page-specific stylesheets.
+ * Keeps one font family and a consistent, readable text scale across pages.
+ */
+
+:root {
+    --portfolio-font-family: "Poppins", "Segoe UI", Arial, sans-serif;
+    --portfolio-text: #51443C;
+    --portfolio-text-muted: #6F5D51;
+    --portfolio-heading: #3B2B24;
+    --portfolio-accent: #93452D;
+    --portfolio-soft: #F8F0E7;
+    --portfolio-border: #E5D8C9;
+}
+
+html {
+    font-size: 16px;
+    text-size-adjust: 100%;
+    -webkit-text-size-adjust: 100%;
+}
+
+body {
+    font-family: var(--portfolio-font-family) !important;
+    font-size: 16px !important;
+    font-weight: 400 !important;
+    line-height: 1.75 !important;
+    color: var(--portfolio-text) !important;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+}
+
+/* Keep normal text consistent without overriding icon-font glyphs. */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+li,
+a,
+label,
+input,
+select,
+textarea,
+button,
+blockquote,
+figcaption,
+dt,
+dd,
+small,
+.navbar,
+.btn,
+.heading-section,
+.resume-wrap,
+.portfolio-card,
+.ftco-footer,
+.project-detail-section,
+.project-entry-card,
+.project-detail-brand {
+    font-family: var(--portfolio-font-family) !important;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: var(--portfolio-heading);
+    font-weight: 600;
+    line-height: 1.35;
+    letter-spacing: -0.015em;
+}
+
+strong,
+b {
+    font-weight: 600;
+}
+
+/* Main reading text across Home, About, Skills and Projects. */
+main p,
+main li,
+main blockquote,
+.ftco-footer p,
+.ftco-footer li {
+    color: var(--portfolio-text) !important;
+    font-size: 16px !important;
+    font-weight: 400 !important;
+    line-height: 1.8 !important;
+}
+
+main .heading-section>p,
+main .heading-section p {
+    color: var(--portfolio-text-muted) !important;
+    font-size: 16px !important;
+    line-height: 1.8 !important;
+}
+
+/* Hero banners use light text over the image and retain that treatment. */
+.hero-wrap p,
+.hero-wrap .breadcrumbs,
+.hero-wrap .breadcrumbs span,
+.hero-wrap h1,
+.hero-wrap h2,
+.hero-wrap h3 {
+    color: #FFFBF5 !important;
+}
+
+.ftco-footer a {
+    color: var(--portfolio-accent) !important;
+}
+
+/* Shared portfolio cards: education, experience, expertise, tools and home cards. */
+.portfolio-card p,
+.portfolio-card li,
+.resume-wrap p,
+.resume-wrap li,
+.services-1 .desc p,
+main .portfolio-card,
+main .resume-wrap {
+    color: var(--portfolio-text) !important;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.portfolio-card p,
+.resume-wrap p,
+.services-1 .desc p {
+    font-size: 16px !important;
+    font-weight: 400 !important;
+}
+
+.portfolio-card h2,
+.portfolio-card h3,
+.resume-wrap h2,
+.resume-wrap h3,
+.services-1 .desc h3 {
+    color: var(--portfolio-heading);
+    font-weight: 600;
+}
+
+/* Metadata is secondary, but should still be easy to read. */
+.resume-wrap .date,
+.resume-wrap .position,
+.about-info li,
+.project-entry-card__period,
+.project-detail-period,
+.project-detail-brand p,
+.breadcrumbs,
+.project-back-link {
+    color: var(--portfolio-text-muted) !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+    line-height: 1.6 !important;
+}
+
+/* Navigation and controls stay slightly smaller than body copy. */
+.navbar .nav-link,
+.navbar .navbar-brand,
+.language-switch__button,
+.btn,
+button,
+input,
+select,
+textarea {
+    font-family: var(--portfolio-font-family) !important;
+}
+
+.navbar .nav-link {
+    font-size: 14px !important;
+    font-weight: 600 !important;
+}
+
+.language-switch__button {
+    font-size: 13px !important;
+    font-weight: 600 !important;
+}
+
+.btn,
+button,
+input,
+select,
+textarea {
+    font-size: 14.5px;
+    font-weight: 500;
+}
+
+/* Project list cards. */
+.project-entry-card__category {
+    color: var(--portfolio-accent) !important;
+    font-size: 13.5px !important;
+    font-weight: 600 !important;
+    line-height: 1.55 !important;
+}
+
+.project-entry-card__period {
+    font-size: 13.5px !important;
+    font-weight: 500 !important;
+}
+
+.project-entry-card__body h3 {
+    color: var(--portfolio-heading) !important;
+    font-size: 20px !important;
+    font-weight: 600 !important;
+    line-height: 1.4 !important;
+}
+
+.project-entry-card__body p {
+    color: var(--portfolio-text) !important;
+    font-size: 16px !important;
+    font-weight: 400 !important;
+    line-height: 1.8 !important;
+}
+
+.project-entry-card__cta,
+.project-entry-card__hover-hint {
+    font-size: 13.5px !important;
+    font-weight: 600 !important;
+    line-height: 1.5 !important;
+}
+
+.projects-instruction {
+    color: var(--portfolio-text) !important;
+    font-size: 14.5px !important;
+    line-height: 1.7 !important;
+}
+
+/* Project detail page: same reading scale as every other page. */
+.project-detail-brand h2 {
+    color: var(--portfolio-heading) !important;
+    font-size: 23px !important;
+    font-weight: 700 !important;
+    line-height: 1.35 !important;
+}
+
+.project-detail-kicker {
+    color: var(--portfolio-accent) !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    letter-spacing: .045em !important;
+    line-height: 1.5 !important;
+}
+
+.project-detail-card h2 {
+    color: var(--portfolio-heading) !important;
+    font-size: 21px !important;
+    font-weight: 700 !important;
+    line-height: 1.4 !important;
+}
+
+.project-detail-card p,
+.project-detail-card .project-overview-lead,
+.project-detail-card .project-overview-description {
+    color: var(--portfolio-text) !important;
+    font-size: 16px !important;
+    font-weight: 400 !important;
+    line-height: 1.85 !important;
+}
+
+.project-detail-card .project-overview-lead {
+    margin: 0 0 20px !important;
+    padding: 14px 17px;
+    color: var(--portfolio-heading) !important;
+    font-weight: 600 !important;
+    background: var(--portfolio-soft);
+    border-left: 4px solid var(--portfolio-accent);
+    border-radius: 0 9px 9px 0;
+}
+
+.project-detail-card .project-overview-description {
+    margin: 0 !important;
+    color: var(--portfolio-text) !important;
+    font-weight: 400 !important;
+}
+
+.project-evidence-link {
+    color: var(--portfolio-accent) !important;
+    font-size: 14.5px !important;
+    font-weight: 600 !important;
+    line-height: 1.6 !important;
+}
+
+.project-links-empty,
+.project-gallery-empty,
+.project-detail-empty p {
+    color: var(--portfolio-text) !important;
+    font-size: 15px !important;
+    line-height: 1.75 !important;
+}
+
+.project-gallery__item figcaption {
+    color: var(--portfolio-text-muted) !important;
+    font-size: 13px !important;
+    line-height: 1.6 !important;
+}
+
+/* Footer, small supporting text and labels. */
+.ftco-footer .ftco-footer-widget h2,
+.ftco-footer .ftco-heading-2 {
+    font-size: 19px;
+    font-weight: 600;
+}
+
+.ftco-footer a,
+.ftco-footer li {
+    font-size: 15px;
+    line-height: 1.75;
+}
+
+/* Better keyboard focus visibility without changing the visual design at rest. */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid rgba(168, 77, 49, .45);
+    outline-offset: 3px;
+}
+
+@media (max-width: 767.98px) {
+    html {
+        font-size: 16px;
+    }
+
+    body,
+    main p,
+    main li,
+    .portfolio-card p,
+    .resume-wrap p,
+    .services-1 .desc p,
+    .project-detail-card p,
+    .project-entry-card__body p {
+        font-size: 15.5px !important;
+        line-height: 1.8 !important;
+    }
+
+    .navbar .nav-link {
+        font-size: 15px !important;
+    }
+
+    .project-detail-card h2 {
+        font-size: 20px !important;
+    }
+
+    .project-detail-brand h2 {
+        font-size: 20px !important;
+    }
+
+    .project-entry-card__body h3 {
+        font-size: 19px !important;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+}

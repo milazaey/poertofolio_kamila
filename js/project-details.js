@@ -299,8 +299,8 @@
       <div class="project-detail-grid">
         <section class="portfolio-card project-detail-card">
           <h2>${escapeHtml(label.overview)}</h2>
-          <p>${escapeHtml(content.overview)}</p>
-          <p>${escapeHtml(content.description)}</p>
+          <p class="project-overview-lead">${escapeHtml(content.overview)}</p>
+          <p class="project-overview-description">${escapeHtml(content.description || "")}</p>
         </section>
         <section class="portfolio-card project-detail-card project-results-card">
           <h2>${escapeHtml(label.results)}</h2>
