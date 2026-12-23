@@ -20,6 +20,8 @@
                 { label: "Facebook Cemmilz", labelEn: "Cemmilz on Facebook", url: "https://www.facebook.com/share/1D5TnNuuCi/" },
                 { label: "YouTube Cemmilz", labelEn: "Cemmilz on YouTube", url: "https://www.youtube.com/@cemmilz.official" }
             ],
+            // Paste the LinkedIn post URL for this project here.
+            documentationUrl: "https://lnkd.in/p/gsXjkWtx",
             en: {
                 title: "Cemmilz Digital Marketing Project",
                 category: "Digital Marketing & Social Media",
@@ -33,7 +35,7 @@
                     "Using Google Trends to explore search interests and support content ideation.",
                     "Using Metricool to review social media activity and performance."
                 ],
-                outcome: "The final workshop report documents the brand development and digital marketing process. The links below provide access to the report and Cemmilz's Instagram, TikTok, Facebook, and YouTube accounts, which were used to introduce the brand and publish promotional content.",
+                outcome: "The links below showcase Cemmilz's brand development and digital marketing work.",
                 galleryNote: "Add social media screenshots, content planner pages, campaign materials, Metricool reports, and Google Trends research images."
             },
             idID: {
@@ -49,7 +51,7 @@
                     "Menggunakan Google Trends untuk menelusuri minat pencarian dan mendukung pencarian ide konten.",
                     "Menggunakan Metricool untuk meninjau aktivitas dan performa media sosial."
                 ],
-                outcome: "Laporan akhir workshop mendokumentasikan proses pengembangan brand dan pemasaran digital Cemmilz. Tautan di bawah menyediakan akses ke laporan serta akun Instagram, TikTok, Facebook, dan YouTube yang digunakan untuk memperkenalkan brand dan mempublikasikan konten promosi.",
+                outcome: "Laporan dan kanal berikut memuat hasil pengembangan brand serta pemasaran digital Cemmilz.",
                 galleryNote: "Tambahkan screenshot media sosial, halaman content planner, materi kampanye, laporan Metricool, dan riset Google Trends."
             }
         },
@@ -64,6 +66,8 @@
                 { label: "TikTok Shop TokTok Bumbu Dapur", labelEn: "TokTok Bumbu Dapur on TikTok Shop", url: "https://www.tiktok.com/@toktok.bumbudapur?_r=1&_t=ZS-9AoQFEukVEa" },
                 { label: "Shopee TokTok Bumbu Dapur", labelEn: "TokTok Bumbu Dapur on Shopee", url: "https://shopee.co.id/shop/1932778792?uls_trackid=57edu3i000eh&utm_content=4Gk2iVmRcDLP1ZuWoRoyCTfdFbzX" }
             ],
+            // Paste the LinkedIn post URL for this project here.
+            documentationUrl: "https://lnkd.in/p/gJB85a_W",
             en: {
                 title: "TokTok Bumbu Dapur",
                 category: "E-commerce Development & Product Promotion",
@@ -77,7 +81,7 @@
                     "Supporting product presentation, including visual identity and product-label materials.",
                     "Producing promotional video content to introduce the products across digital channels."
                 ],
-                outcome: "The project report documents the e-commerce website, product catalog and information, the Shopee and TikTok Shop storefronts, and five AI-assisted promotional videos. The links below lead to the project report and the two marketplace stores developed for TokTok.",
+                outcome: "The links below showcase TokTok Bumbu Dapur's e-commerce development and promotional work.",
                 galleryNote: "Add marketplace screenshots, product images, label designs, store assets, workshop documentation, and promotional video stills."
             },
             idID: {
@@ -93,7 +97,7 @@
                     "Mendukung penyajian produk, termasuk identitas visual dan materi label produk.",
                     "Membuat konten video promosi untuk memperkenalkan produk melalui kanal digital."
                 ],
-                outcome: "Laporan proyek mendokumentasikan pengembangan website e-commerce, katalog dan informasi produk, toko TokTok di Shopee dan TikTok Shop, serta lima video promosi berbasis AI. Tautan di bawah mengarah ke laporan proyek dan dua toko marketplace yang dikembangkan untuk TokTok.",
+                outcome: "Dokumen dan kanal berikut menampilkan hasil pengembangan e-commerce dan promosi TokTok Bumbu Dapur.",
                 galleryNote: "Tambahkan screenshot marketplace, foto produk, desain label, aset toko, dokumentasi workshop, dan cuplikan video promosi."
             }
         },
@@ -106,6 +110,8 @@
             links: [
                 { label: "Video Promosi Program Studi (YouTube)", labelEn: "Study Program Promotional Video (YouTube)", url: "https://youtube.com/shorts/P5_2ZqWMxNA?si=netMD4DFQfPatTmj" }
             ],
+            // Paste the LinkedIn post URL for this project here.
+            documentationUrl: "",
             en: {
                 title: "Study Program Promotional Video",
                 category: "Video Production & Content Creation",
@@ -119,7 +125,7 @@
                     "Editing and assembling the footage into the final promotional video.",
                     "Preparing supporting copywriting and captions for publication."
                 ],
-                outcome: "The main outcome is a completed study program promotional video published on YouTube Shorts. The link below opens the published video so viewers can watch the final production.",
+                outcome: "The video below is the final promotional content produced for the Digital Business study program.",
                 galleryNote: "Add behind-the-scenes photos, production documentation, selected video frames, and screenshots of the published YouTube video."
             },
             idID: {
@@ -135,7 +141,7 @@
                     "Menyunting dan merangkai footage menjadi video promosi akhir.",
                     "Menyusun copywriting dan caption pendukung untuk publikasi."
                 ],
-                outcome: "Hasil utama proyek ini adalah video promosi program studi yang telah dipublikasikan melalui YouTube Shorts. Tautan di bawah mengarahkan pengunjung langsung ke video hasil akhir produksi.",
+                outcome: "Video berikut merupakan hasil akhir produksi konten promosi Program Studi Bisnis Digital.",
                 galleryNote: "Tambahkan foto di balik layar, dokumentasi produksi, cuplikan frame video, dan screenshot video YouTube yang telah dipublikasikan."
             }
         }
@@ -148,6 +154,10 @@
             back: "Back to all projects",
             overview: "Project Overview",
             results: "Project Results",
+            documentationTitle: "Project Documentation",
+            documentationText: "Project activities and updates are documented in the LinkedIn post.",
+            documentationLink: "View documentation on LinkedIn",
+            documentationPending: "LinkedIn post link has not been added yet.",
             noLinks: "Project report, social media, marketplace, or video links will appear here when added.",
             invalid: "This project could not be found.",
             return: "Back to Projects"
@@ -158,6 +168,10 @@
             back: "Kembali ke semua proyek",
             overview: "Ringkasan Proyek",
             results: "Hasil Proyek",
+            documentationTitle: "Dokumentasi Proyek",
+            documentationText: "Dokumentasi proses dan hasil proyek dapat dilihat melalui postingan LinkedIn.",
+            documentationLink: "Lihat dokumentasi di LinkedIn",
+            documentationPending: "Tautan postingan LinkedIn belum ditambahkan.",
             noLinks: "Tautan laporan, media sosial, marketplace, atau video proyek akan ditampilkan di sini setelah ditambahkan.",
             invalid: "Proyek tidak ditemukan.",
             return: "Kembali ke Proyek"
@@ -265,6 +279,24 @@
         }).join("")}</div>`;
     }
 
+    function renderDocumentation(project, language, label) {
+        const url = String(project.documentationUrl || "").trim();
+        const isAvailable = validPublicUrl(url);
+        const cardContent = `
+          <span class="project-documentation-kicker">LinkedIn</span>
+          <span class="project-documentation-copy">
+            <strong>${escapeHtml(label.documentationTitle)}</strong>
+            <span>${escapeHtml(label.documentationText)}</span>
+          </span>
+          <span class="project-documentation-action">${escapeHtml(isAvailable ? label.documentationLink : label.documentationPending)}${isAvailable ? ' <span aria-hidden="true">↗</span>' : ''}</span>`;
+
+        if (isAvailable) {
+            return `<a class="project-documentation-card" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${cardContent}</a>`;
+        }
+
+        return `<div class="project-documentation-card is-pending" aria-disabled="true">${cardContent}</div>`;
+    }
+
     function renderDetail(language) {
         const root = document.getElementById("project-detail-content");
         if (!root) return;
@@ -306,6 +338,7 @@
           <h2>${escapeHtml(label.results)}</h2>
           <p>${escapeHtml(content.outcome)}</p>
           <div class="project-results-links">${renderLinks(project, language, label)}</div>
+          ${renderDocumentation(project, language, label)}
         </section>
       </div>`;
 

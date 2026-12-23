@@ -144,7 +144,7 @@
       "projects.section.big": "Projects",
       "projects.section.title": "Selected Projects",
       "projects.section.description": "A selection of collaborative projects in digital marketing, e-commerce development, and video production.",
-      "projects.section.hint": "Select a project card to explore its overview, team activities, documentation, and supporting links.",
+      "projects.section.hint": "Select a project card to explore its overview and project outcomes.",
       "projects.case.note": "<small>Note: The images above are sample images from the Clark template. Replace them with your own work before publishing.</small>"
     },
     "id": {
@@ -285,7 +285,7 @@
       "projects.section.big": "Proyek",
       "projects.section.title": "Proyek Terpilih",
       "projects.section.description": "Pilihan proyek kolaboratif di bidang pemasaran digital, pengembangan e-commerce, dan produksi video.",
-      "projects.section.hint": "Pilih kartu proyek untuk melihat ringkasan, aktivitas tim, dokumentasi, dan tautan pendukung.",
+      "projects.section.hint": "Pilih kartu proyek untuk melihat ringkasan dan hasil dari setiap proyek.",
       "projects.case.note": "<small>Catatan: Gambar di atas merupakan gambar contoh dari template Clark. Ganti dengan karya Anda sendiri sebelum dipublikasikan.</small>"
     }
   };

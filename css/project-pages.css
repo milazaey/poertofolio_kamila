@@ -516,3 +516,98 @@
         letter-spacing: .035em;
     }
 }
+
+
+/* Separate LinkedIn documentation card: intentionally distinct from the main project outputs. */
+.project-results-card .project-documentation-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    width: 100%;
+    margin-top: 17px;
+    padding: 16px 17px;
+    color: #555B3B !important;
+    text-decoration: none !important;
+    background: #F0F1E8;
+    border: 1px solid #D7DBC8;
+    border-radius: 12px;
+    transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease, background .2s ease;
+}
+
+.project-results-card a.project-documentation-card:hover,
+.project-results-card a.project-documentation-card:focus-visible {
+    color: #454B2F !important;
+    background: #EAEDDF;
+    border-color: #858B61;
+    box-shadow: 0 7px 18px rgba(72, 78, 48, .09);
+    transform: translateY(-2px);
+    outline: none;
+}
+
+.project-results-card .project-documentation-card.is-pending {
+    color: #696E53 !important;
+    border-style: dashed;
+    box-shadow: none;
+}
+
+.project-documentation-kicker {
+    display: block;
+    color: #777A54;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .12em;
+    line-height: 1.4;
+    text-transform: uppercase;
+}
+
+.project-documentation-copy {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    min-width: 0;
+}
+
+.project-results-card .project-documentation-copy strong {
+    display: block;
+    color: #454B2F !important;
+    font-size: 15px !important;
+    font-weight: 700 !important;
+    line-height: 1.45 !important;
+}
+
+.project-results-card .project-documentation-copy>span {
+    display: block;
+    color: #656B4B !important;
+    font-size: 13.5px !important;
+    font-weight: 400 !important;
+    line-height: 1.6 !important;
+}
+
+.project-documentation-action {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 3px;
+    color: #5C633D;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.45;
+}
+
+.project-documentation-card.is-pending .project-documentation-action {
+    color: #7C8068;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .project-documentation-card {
+        transition: none !important;
+    }
+
+    .project-results-card a.project-documentation-card:hover,
+    .project-results-card a.project-documentation-card:focus-visible {
+        transform: none !important;
+    }
+}

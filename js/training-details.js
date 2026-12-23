@@ -17,7 +17,7 @@
                 en: "Certificate of Completion",
                 id: "Sertifikat Penyelesaian"
             },
-            certificateUrl: "",
+            certificateUrl: "http://clark-v1.0.0.test/documents/davinci-beginner.pdf",
             en: {
                 title: "DaVinci Resolve Beginner Training",
                 category: "Beginner Training",
@@ -30,7 +30,7 @@
                     "Building a foundation for a structured video-editing workflow."
                 ],
                 evidenceTitle: "Certificate Evidence",
-                evidenceText: "The certificate document can be attached here so visitors can review the supporting proof of completion.",
+                evidenceText: "Official certificate issued by the training provider.",
                 missingDocument: "No certificate file has been linked yet. Add the document path in training-details.js when it is ready.",
                 certificateButton: "View Certificate"
             },
@@ -46,7 +46,7 @@
                     "Membangun pemahaman awal terhadap alur kerja penyuntingan video."
                 ],
                 evidenceTitle: "Bukti Sertifikat",
-                evidenceText: "Dokumen sertifikat dapat dilampirkan di bagian ini agar pengunjung dapat melihat bukti penyelesaian pelatihan.",
+                evidenceText: "Sertifikat resmi dari penyelenggara pelatihan.",
                 missingDocument: "Dokumen sertifikat belum ditautkan. Tambahkan lokasi file pada training-details.js setelah dokumennya siap.",
                 certificateButton: "Lihat Sertifikat"
             }
