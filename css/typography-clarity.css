@@ -364,3 +364,66 @@ textarea:focus-visible {
         animation-iteration-count: 1 !important;
     }
 }
+
+
+/* Footer contrast correction.
+   The footer uses a dark espresso background, so its text must remain light.
+   Keep button styling intact while brightening supporting copy and navigation links. */
+.ftco-footer {
+    color: #E8DDD2 !important;
+}
+
+.ftco-footer .ftco-footer-widget h2,
+.ftco-footer .ftco-heading-2 {
+    color: #FFFBF5 !important;
+    font-size: 19px !important;
+    font-weight: 600 !important;
+}
+
+.ftco-footer .ftco-footer-widget p,
+.ftco-footer .ftco-footer-widget li,
+.ftco-footer .ftco-footer-widget li a:not(.btn),
+.ftco-footer .footer-copyright {
+    color: #E1D4C8 !important;
+}
+
+.ftco-footer .ftco-footer-widget li a:not(.btn) {
+    font-weight: 500 !important;
+    text-decoration: none;
+    transition: color .2s ease;
+}
+
+.ftco-footer .ftco-footer-widget li a:not(.btn):hover,
+.ftco-footer .ftco-footer-widget li a:not(.btn):focus-visible {
+    color: #E5B85C !important;
+}
+
+.ftco-footer .ftco-footer-widget p {
+    font-size: 15.5px !important;
+    line-height: 1.8 !important;
+}
+
+.ftco-footer .ftco-footer-widget li {
+    font-size: 15px !important;
+    line-height: 1.8 !important;
+}
+
+.ftco-footer .footer-copyright {
+    color: #CFC0B3 !important;
+    font-size: 14px !important;
+    line-height: 1.7 !important;
+}
+
+.ftco-footer .btn,
+.ftco-footer a.btn {
+    /* Preserve the existing contact-button appearance. */
+    color: inherit;
+}
+
+@media (max-width: 767.98px) {
+
+    .ftco-footer .ftco-footer-widget p,
+    .ftco-footer .ftco-footer-widget li {
+        font-size: 15px !important;
+    }
+}
