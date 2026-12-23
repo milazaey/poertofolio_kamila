@@ -14,7 +14,11 @@
             logoAlternates: ["images/projects/cemmilz/logocemmilz.png"],
             photos: [],
             links: [
-                { label: "Laporan Proyek Cemmilz (PDF)", labelEn: "Cemmilz Project Report (PDF)", url: "" }
+                { label: "Laporan Proyek Cemmilz (PDF)", labelEn: "Cemmilz Project Report (PDF)", url: "https://drive.google.com/drive/folders/1MdCgkgrboooccZ59_t3FLMwcmE2-n1FS?usp=sharing2" },
+                { label: "Instagram Cemmilz", labelEn: "Cemmilz on Instagram", url: "https://www.instagram.com/cemmilz.official/" },
+                { label: "TikTok Cemmilz", labelEn: "Cemmilz on TikTok", url: "https://www.tiktok.com/@cemmilz.offifial?is_from_webapp=1&sender_device=pc" },
+                { label: "Facebook Cemmilz", labelEn: "Cemmilz on Facebook", url: "https://www.facebook.com/share/1D5TnNuuCi/" },
+                { label: "YouTube Cemmilz", labelEn: "Cemmilz on YouTube", url: "https://www.youtube.com/@cemmilz.official" }
             ],
             en: {
                 title: "Cemmilz Digital Marketing Project",
@@ -54,7 +58,9 @@
             logoAlternates: ["images/projects/toktok/logotoktok.png"],
             photos: [],
             links: [
-                { label: "Laporan Proyek TokTok Bumbu Dapur (PDF)", labelEn: "TokTok Bumbu Dapur Project Report (PDF)", url: "" }
+                { label: "Laporan Proyek TokTok Bumbu Dapur (PDF)", labelEn: "TokTok Bumbu Dapur Project Report (PDF)", url: "https://drive.google.com/drive/folders/17WrTSzwqbjzbjTIufkiQOMas2tE7p-zK?usp=sharing" },
+                { label: "TikTok Shop TokTok Bumbu Dapur", labelEn: "TokTok Bumbu Dapur on TikTok Shop", url: "https://www.tiktok.com/@toktok.bumbudapur?_r=1&_t=ZS-9AoQFEukVEa" },
+                { label: "Shopee TokTok Bumbu Dapur", labelEn: "TokTok Bumbu Dapur on Shopee", url: "https://shopee.co.id/shop/1932778792?uls_trackid=57edu3i000eh&utm_content=4Gk2iVmRcDLP1ZuWoRoyCTfdFbzX" }
             ],
             en: {
                 title: "TokTok Bumbu Dapur",
@@ -94,7 +100,7 @@
             logoAlternates: ["images/projects/promosiprodi/logoprodi.png"],
             photos: [],
             links: [
-                { label: "Video Promosi Program Studi (YouTube)", labelEn: "Study Program Promotional Video (YouTube)", url: "" }
+                { label: "Video Promosi Program Studi (YouTube)", labelEn: "Study Program Promotional Video (YouTube)", url: "https://youtube.com/shorts/P5_2ZqWMxNA?si=netMD4DFQfPatTmj" }
             ],
             en: {
                 title: "Study Program Promotional Video",
@@ -135,14 +141,8 @@
             detail: "View project details",
             back: "Back to all projects",
             overview: "Project Overview",
-            contribution: "Team Collaboration & Contributions",
-            activities: "Project Scope & Activities",
-            outcome: "Project Outcome",
-            gallery: "Project Documentation",
-            links: "Reports & Project Links",
-            noLinks: "Add the public report or video URL in js/project-details.js to activate this link.",
-            noPhotos: "Project photos have not been added yet.",
-            photoFolder: "Place documentation photos in:",
+            results: "Project Results",
+            noLinks: "Project report, social media, marketplace, or video links will appear here when added.",
             invalid: "This project could not be found.",
             return: "Back to Projects"
         },
@@ -151,14 +151,8 @@
             detail: "Lihat detail proyek",
             back: "Kembali ke semua proyek",
             overview: "Ringkasan Proyek",
-            contribution: "Kolaborasi Tim & Kontribusi",
-            activities: "Ruang Lingkup & Aktivitas Proyek",
-            outcome: "Hasil Proyek",
-            gallery: "Dokumentasi Proyek",
-            links: "Laporan & Tautan Proyek",
-            noLinks: "Masukkan URL laporan atau video publik di js/project-details.js untuk mengaktifkan tautan ini.",
-            noPhotos: "Foto dokumentasi proyek belum ditambahkan.",
-            photoFolder: "Simpan foto dokumentasi ke folder:",
+            results: "Hasil Proyek",
+            noLinks: "Tautan laporan, media sosial, marketplace, atau video proyek akan ditampilkan di sini setelah ditambahkan.",
             invalid: "Proyek tidak ditemukan.",
             return: "Kembali ke Proyek"
         }
@@ -254,21 +248,6 @@
         attachLogoFallbacks(grid, ".project-entry-card__logo");
     }
 
-    function renderGallery(project, content, id, label) {
-        const photos = Array.isArray(project.photos) ? project.photos : [];
-        if (!photos.length) {
-            return `<div class="project-gallery-empty">
-        <span class="project-gallery-empty__icon" aria-hidden="true">▧</span>
-        <strong>${escapeHtml(label.noPhotos)}</strong>
-        <span>${escapeHtml(label.photoFolder)} <code>images/projects/${escapeHtml(id)}/</code></span>
-        <small>${escapeHtml(content.galleryNote)}</small>
-      </div>`;
-        }
-        return `<div class="project-gallery">${photos.map(function (path, index) {
-            return `<figure class="project-gallery__item"><img src="${escapeHtml(path)}" alt="${escapeHtml(content.title)} documentation ${index + 1}" loading="lazy" /><figcaption>${escapeHtml(content.title)} · ${index + 1}</figcaption></figure>`;
-        }).join("")}</div>`;
-    }
-
     function renderLinks(project, language, label) {
         const entries = (project.links || []).filter(function (item) { return validPublicUrl(item.url); });
         if (!entries.length) {
@@ -308,28 +287,22 @@
       <span class="project-detail-brand__logo">${logoImageMarkup(project, content.title, "project-detail-brand__image")}</span>
       <div><span class="project-detail-kicker">${escapeHtml(content.category)}</span><h2>${escapeHtml(content.title)}</h2><p>${escapeHtml(project.period || "")}</p></div>
     </div>`;
-        const activities = content.activities.map(function (item) { return `<li>${escapeHtml(item)}</li>`; }).join("");
 
         root.innerHTML = `
       ${logoBlock}
       <div class="project-detail-grid">
-        <div class="project-detail-main">
-          <section class="portfolio-card project-detail-card"><h2>${escapeHtml(label.overview)}</h2><p>${escapeHtml(content.overview)}</p></section>
-          <section class="portfolio-card project-detail-card"><h2>${escapeHtml(label.contribution)}</h2><p>${escapeHtml(content.contribution)}</p></section>
-          <section class="portfolio-card project-detail-card"><h2>${escapeHtml(label.activities)}</h2><ul class="project-activity-list">${activities}</ul></section>
-          <section class="portfolio-card project-detail-card"><h2>${escapeHtml(label.outcome)}</h2><p>${escapeHtml(content.outcome)}</p></section>
-        </div>
-        <aside class="project-detail-aside">
-          <section class="portfolio-card project-detail-card project-gallery-card"><h2>${escapeHtml(label.gallery)}</h2>${renderGallery(project, content, id, label)}</section>
-          <section class="portfolio-card project-detail-card"><h2>${escapeHtml(label.links)}</h2>${renderLinks(project, language, label)}<p class="project-detail-hint">Edit the <code>links</code> list for this project in <code>js/project-details.js</code> and paste its public URL in the empty <code>url</code> field.</p></section>
-        </aside>
+        <section class="portfolio-card project-detail-card">
+          <h2>${escapeHtml(label.overview)}</h2>
+          <p>${escapeHtml(content.overview)}</p>
+        </section>
+        <section class="portfolio-card project-detail-card project-results-card">
+          <h2>${escapeHtml(label.results)}</h2>
+          <p>${escapeHtml(content.outcome)}</p>
+          <div class="project-results-links">${renderLinks(project, language, label)}</div>
+        </section>
       </div>`;
 
         attachLogoFallbacks(root, ".project-detail-brand__image");
-        root.querySelectorAll(".project-gallery__item img").forEach(function (image) {
-            image.addEventListener("error", function () { image.style.display = "none"; image.parentElement.classList.add("is-placeholder"); }, { once: true });
-            image.addEventListener("load", function () { image.parentElement.classList.add("has-image"); }, { once: true });
-        });
     }
 
     function render(language) { renderCards(language); renderDetail(language); }
@@ -338,6 +311,3 @@
     });
     render(currentLanguage());
 })();
-
-
-
