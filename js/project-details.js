@@ -24,7 +24,8 @@
                 title: "Cemmilz Digital Marketing Project",
                 category: "Digital Marketing & Social Media",
                 short: "A collaborative digital marketing project covering social media channels, content planning, trend research, and performance monitoring.",
-                overview: "Cemmilz is a mie lidi snack brand developed through a college team project. The project focused on building a more structured digital marketing presence and planning content across several social platforms.",
+                overview: "A brand development and digital marketing project for Cemmilz, a mie lidi snack brand, with a focus on brand identity, content strategy, and social media management.",
+                description: "As a team, we developed Cemmilz's brand identity through its logo, slogan, and packaging, then defined school and university students as the primary audience. The content plan used themes drawn from everyday situations, such as sharing snacks with friends and having a snack while working on assignments. Google Trends supported keyword and hashtag research, while Metricool was used to schedule posts and monitor activity across Instagram, TikTok, Facebook, and YouTube.",
                 contribution: "This was a team project. The scope presented here reflects the team's collective work; the specific individual responsibilities can be added to the portfolio description once finalized.",
                 activities: [
                     "Building and developing Cemmilz's presence on Instagram, TikTok, Facebook, and YouTube.",
@@ -32,14 +33,15 @@
                     "Using Google Trends to explore search interests and support content ideation.",
                     "Using Metricool to review social media activity and performance."
                 ],
-                outcome: "A coordinated digital marketing workflow for Cemmilz, supported by platform content, a content planner, trend research, and performance-monitoring insights.",
+                outcome: "The final workshop report documents the brand development and digital marketing process. The links below provide access to the report and Cemmilz's Instagram, TikTok, Facebook, and YouTube accounts, which were used to introduce the brand and publish promotional content.",
                 galleryNote: "Add social media screenshots, content planner pages, campaign materials, Metricool reports, and Google Trends research images."
             },
             idID: {
                 title: "Proyek Pemasaran Digital Cemmilz",
                 category: "Pemasaran Digital & Media Sosial",
                 short: "Proyek pemasaran digital kolaboratif yang mencakup kanal media sosial, perencanaan konten, riset tren, dan pemantauan performa.",
-                overview: "Cemmilz merupakan proyek perkuliahan berbasis tim untuk produk camilan mie lidi. Proyek ini berfokus pada pengembangan kehadiran digital merek dan penyusunan konten untuk beberapa platform media sosial.",
+                overview: "Proyek pengembangan brand dan pemasaran digital untuk produk camilan mie lidi Cemmilz, dengan fokus pada identitas merek, strategi konten, dan pengelolaan media sosial.",
+                description: "Dalam proyek tim ini, kami membangun identitas brand melalui perancangan logo, slogan, dan kemasan, lalu menentukan pelajar dan mahasiswa sebagai target audiens utama. Content planner disusun dengan tema yang dekat dengan keseharian audiens, seperti momen ngemil bersama teman dan menemani waktu mengerjakan tugas. Google Trends dimanfaatkan untuk riset keyword dan hashtag, sedangkan Metricool digunakan untuk menjadwalkan publikasi serta memantau aktivitas akun Instagram, TikTok, Facebook, dan YouTube.",
                 contribution: "Proyek ini dikerjakan secara berkelompok. Cakupan yang ditampilkan merupakan hasil kerja tim; uraian tanggung jawab individu dapat ditambahkan setelah pembagian kontribusi pribadi difinalisasi.",
                 activities: [
                     "Membangun dan mengembangkan kehadiran Cemmilz di Instagram, TikTok, Facebook, dan YouTube.",
@@ -47,7 +49,7 @@
                     "Menggunakan Google Trends untuk menelusuri minat pencarian dan mendukung pencarian ide konten.",
                     "Menggunakan Metricool untuk meninjau aktivitas dan performa media sosial."
                 ],
-                outcome: "Alur kerja pemasaran digital Cemmilz yang didukung konten lintas platform, content planner, riset tren, dan pemantauan performa.",
+                outcome: "Laporan akhir workshop mendokumentasikan proses pengembangan brand dan pemasaran digital Cemmilz. Tautan di bawah menyediakan akses ke laporan serta akun Instagram, TikTok, Facebook, dan YouTube yang digunakan untuk memperkenalkan brand dan mempublikasikan konten promosi.",
                 galleryNote: "Tambahkan screenshot media sosial, halaman content planner, materi kampanye, laporan Metricool, dan riset Google Trends."
             }
         },
@@ -66,7 +68,8 @@
                 title: "TokTok Bumbu Dapur",
                 category: "E-commerce Development & Product Promotion",
                 short: "A team project to develop TokTok Bumbu Dapur's e-commerce presence on TikTok Shop and Shopee, supported by product assets and promotional content.",
-                overview: "This college project focused on strengthening the digital sales channels of TokTok Bumbu Dapur. The team worked on establishing and developing the brand's presence on TikTok Shop and Shopee, while preparing the supporting product and promotional assets.",
+                overview: "A digital marketing and e-commerce development project for TokTok Bumbu Dapur, an Indonesian food business, focused on expanding its online product information and sales channels.",
+                description: "TokTok offers rebon shrimp terasi powder and three ready-to-use seasoning varieties: red, yellow, and white. The team developed digital channels to help prospective customers discover the products and access online purchasing options. The work included an e-commerce website as an information and product-catalog hub, storefront development on Shopee and TikTok Shop, product presentation assets, and five AI-assisted promotional videos featuring the seasonings, rebon shrimp terasi, and package unboxing.",
                 contribution: "This was a collaborative team project. The description below covers the team's project scope; individual responsibilities should be specified separately according to the work personally handled.",
                 activities: [
                     "Developing the TokTok Bumbu Dapur storefront presence on TikTok Shop and Shopee.",
@@ -74,14 +77,15 @@
                     "Supporting product presentation, including visual identity and product-label materials.",
                     "Producing promotional video content to introduce the products across digital channels."
                 ],
-                outcome: "A developed e-commerce presence for TokTok Bumbu Dapur on two marketplace platforms, supported by product presentation assets and promotional video materials.",
+                outcome: "The project report documents the e-commerce website, product catalog and information, the Shopee and TikTok Shop storefronts, and five AI-assisted promotional videos. The links below lead to the project report and the two marketplace stores developed for TokTok.",
                 galleryNote: "Add marketplace screenshots, product images, label designs, store assets, workshop documentation, and promotional video stills."
             },
             idID: {
                 title: "TokTok Bumbu Dapur",
                 category: "Pengembangan E-commerce & Promosi Produk",
                 short: "Proyek tim untuk mengembangkan kehadiran e-commerce TokTok Bumbu Dapur di TikTok Shop dan Shopee, didukung aset produk dan konten promosi.",
-                overview: "Proyek perkuliahan ini berfokus pada pengembangan kanal penjualan digital TokTok Bumbu Dapur. Tim mengembangkan kehadiran merek di TikTok Shop dan Shopee, sekaligus menyiapkan aset pendukung untuk tampilan produk dan promosi.",
+                overview: "Proyek pengembangan pemasaran dan penjualan digital untuk UMKM TokTok Bumbu Dapur melalui website e-commerce, marketplace, dan materi promosi produk.",
+                description: "TokTok merupakan UMKM yang menawarkan terasi powder udang rebon serta tiga varian bumbu dasar, yaitu merah, kuning, dan putih. Dalam proyek tim ini, kami mengembangkan kanal digital agar calon pelanggan lebih mudah mengenal produk dan mengakses pembelian secara online. Pekerjaan mencakup pengembangan website e-commerce sebagai pusat informasi dan katalog, pengembangan toko di Shopee dan TikTok Shop, penyiapan aset visual serta informasi produk, dan produksi lima video promosi berbasis AI yang mengangkat produk bumbu dasar, terasi udang rebon, hingga unboxing paket TOKTOK.",
                 contribution: "Proyek ini dikerjakan secara kolaboratif bersama tim. Uraian berikut menjelaskan cakupan proyek tim; tanggung jawab individu sebaiknya dirinci terpisah sesuai pekerjaan yang benar-benar lu tangani.",
                 activities: [
                     "Mengembangkan kehadiran toko TokTok Bumbu Dapur di TikTok Shop dan Shopee.",
@@ -89,7 +93,7 @@
                     "Mendukung penyajian produk, termasuk identitas visual dan materi label produk.",
                     "Membuat konten video promosi untuk memperkenalkan produk melalui kanal digital."
                 ],
-                outcome: "Pengembangan kehadiran e-commerce TokTok Bumbu Dapur di dua platform marketplace, didukung aset penyajian produk dan materi video promosi.",
+                outcome: "Laporan proyek mendokumentasikan pengembangan website e-commerce, katalog dan informasi produk, toko TokTok di Shopee dan TikTok Shop, serta lima video promosi berbasis AI. Tautan di bawah mengarah ke laporan proyek dan dua toko marketplace yang dikembangkan untuk TokTok.",
                 galleryNote: "Tambahkan screenshot marketplace, foto produk, desain label, aset toko, dokumentasi workshop, dan cuplikan video promosi."
             }
         },
@@ -106,7 +110,8 @@
                 title: "Study Program Promotional Video",
                 category: "Video Production & Content Creation",
                 short: "A team-produced promotional video, developed from the initial concept and production process through editing and copywriting.",
-                overview: "A collaborative content-production project to create a promotional video introducing the study program. The process covered the creative development and production stages, with the completed video intended for digital publication.",
+                overview: "A collaborative video-production project to introduce the study program through promotional audiovisual content prepared for digital publication.",
+                description: "The team developed the initial idea and promotional direction, planned and carried out the video shoot, and edited the footage into the final video. Supporting copywriting and captions were also prepared for publication, bringing the creative, production, and post-production stages together in one content project.",
                 contribution: "The video was produced as a team project. The team's workflow covered ideation, video shooting, editing, and supporting copy. Individual responsibilities can be specified separately based on each member's actual role.",
                 activities: [
                     "Developing the initial idea and promotional content direction.",
@@ -114,14 +119,15 @@
                     "Editing and assembling the footage into the final promotional video.",
                     "Preparing supporting copywriting and captions for publication."
                 ],
-                outcome: "A completed promotional video for the study program, supported by publication-ready copy and caption materials.",
+                outcome: "The main outcome is a completed study program promotional video published on YouTube Shorts. The link below opens the published video so viewers can watch the final production.",
                 galleryNote: "Add behind-the-scenes photos, production documentation, selected video frames, and screenshots of the published YouTube video."
             },
             idID: {
                 title: "Video Promosi Program Studi",
                 category: "Produksi Video & Pembuatan Konten",
                 short: "Video promosi yang diproduksi bersama tim, mulai dari pengembangan ide dan proses produksi hingga editing dan copywriting.",
-                overview: "Proyek produksi konten kolaboratif untuk membuat video promosi yang memperkenalkan program studi. Prosesnya mencakup tahap pengembangan ide kreatif hingga produksi, dengan hasil akhir berupa video untuk publikasi digital.",
+                overview: "Proyek produksi video kolaboratif untuk memperkenalkan program studi melalui konten audiovisual yang disiapkan untuk publikasi digital.",
+                description: "Proses kerja tim dimulai dari pengembangan ide dan penentuan arah konten promosi, kemudian dilanjutkan dengan perencanaan serta pengambilan gambar. Footage yang terkumpul disunting menjadi video akhir, sementara copywriting dan caption disiapkan sebagai materi pendukung publikasi. Dengan demikian, proyek ini mencakup rangkaian proses kreatif, produksi, hingga pascaproduksi konten.",
                 contribution: "Video ini diproduksi sebagai proyek tim. Alur kerja tim mencakup pengembangan ide, pengambilan video, editing, dan penyusunan copy pendukung. Tanggung jawab individu dapat dirinci sesuai peran nyata setiap anggota.",
                 activities: [
                     "Mengembangkan ide awal dan arah konten promosi.",
@@ -129,7 +135,7 @@
                     "Menyunting dan merangkai footage menjadi video promosi akhir.",
                     "Menyusun copywriting dan caption pendukung untuk publikasi."
                 ],
-                outcome: "Video promosi program studi yang telah selesai diproduksi, dilengkapi materi copy dan caption untuk publikasi.",
+                outcome: "Hasil utama proyek ini adalah video promosi program studi yang telah dipublikasikan melalui YouTube Shorts. Tautan di bawah mengarahkan pengunjung langsung ke video hasil akhir produksi.",
                 galleryNote: "Tambahkan foto di balik layar, dokumentasi produksi, cuplikan frame video, dan screenshot video YouTube yang telah dipublikasikan."
             }
         }
@@ -294,6 +300,7 @@
         <section class="portfolio-card project-detail-card">
           <h2>${escapeHtml(label.overview)}</h2>
           <p>${escapeHtml(content.overview)}</p>
+          <p>${escapeHtml(content.description)}</p>
         </section>
         <section class="portfolio-card project-detail-card project-results-card">
           <h2>${escapeHtml(label.results)}</h2>
