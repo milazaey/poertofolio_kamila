@@ -58,7 +58,7 @@
                 en: "Training",
                 id: "Pelatihan"
             },
-            certificateUrl: "",
+            certificateUrl: "http://clark-v1.0.0.test/documents/davinci-editor.pdf",
             en: {
                 title: "DaVinci Resolve Editing Training",
                 category: "Video Editing Training",
