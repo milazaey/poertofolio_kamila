@@ -99,7 +99,7 @@ try {
     scripts.push("js/project-details.js");
   }
   if (currentFile === "training-detail.html") {
-    scripts.push("js/training-details.js");
+    scripts.push("js/training-details.js?v=20261231-01");
   }
 
   for (const src of scripts) await loadScript(src);

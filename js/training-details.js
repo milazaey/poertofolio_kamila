@@ -30,8 +30,8 @@
                     "Building a foundation for a structured video-editing workflow."
                 ],
                 evidenceTitle: "Certificate Evidence",
-                evidenceText: "Official certificate issued by the training provider.",
-                missingDocument: "No certificate file has been linked yet. Add the document path in training-details.js when it is ready.",
+                evidenceText: "Official certificate issued by Blackmagic Design.",
+                missingDocument: "No certificate file has been linked yet.",
                 certificateButton: "View Certificate"
             },
             id: {
@@ -46,8 +46,8 @@
                     "Membangun pemahaman awal terhadap alur kerja penyuntingan video."
                 ],
                 evidenceTitle: "Bukti Sertifikat",
-                evidenceText: "Sertifikat resmi dari penyelenggara pelatihan.",
-                missingDocument: "Dokumen sertifikat belum ditautkan. Tambahkan lokasi file pada training-details.js setelah dokumennya siap.",
+                evidenceText: "Sertifikat resmi yang diterbitkan oleh Blackmagic Design.",
+                missingDocument: "File sertifikat belum ditautkan.",
                 certificateButton: "Lihat Sertifikat"
             }
         },
@@ -55,10 +55,10 @@
             year: "2026",
             provider: "Blackmagic Design",
             certificateType: {
-                en: "Training",
-                id: "Pelatihan"
+                en: "Certified User",
+                id: "Pengguna Bersertifikat"
             },
-            certificateUrl: "http://clark-v1.0.0.test/documents/davinci-editor.pdf",
+            certificateUrl: "documents/davinci-editor.pdf",
             en: {
                 title: "DaVinci Resolve Editing Training",
                 category: "Video Editing Training",
@@ -71,10 +71,10 @@
                     "Applying transitions and maintaining editing flow.",
                     "Preparing and delivering the finished project."
                 ],
-                evidenceTitle: "Supporting Document",
-                evidenceText: "A course certificate or other supporting training document can be attached here when available.",
-                missingDocument: "No supporting document has been linked yet. Add the file path in training-details.js when ready.",
-                certificateButton: "View Training Document"
+                evidenceTitle: "Certificate Evidence",
+                evidenceText: "Official certificate issued by Blackmagic Design.",
+                missingDocument: "No certificate file has been linked yet.",
+                certificateButton: "View Certificate"
             },
             id: {
                 title: "Pelatihan Penyuntingan DaVinci Resolve",
@@ -88,10 +88,10 @@
                     "Menggunakan transisi dan menjaga alur penyuntingan.",
                     "Menyiapkan dan mengekspor hasil akhir proyek."
                 ],
-                evidenceTitle: "Dokumen Pendukung",
-                evidenceText: "Sertifikat kursus atau dokumen pendukung pelatihan dapat ditambahkan di bagian ini ketika sudah tersedia.",
-                missingDocument: "Belum ada dokumen pendukung yang ditautkan. Tambahkan lokasi file pada training-details.js setelah siap.",
-                certificateButton: "Lihat Dokumen Pelatihan"
+                evidenceTitle: "Bukti Sertifikat",
+                evidenceText: "Sertifikat resmi yang diterbitkan oleh Blackmagic Design.",
+                missingDocument: "File sertifikat belum ditautkan.",
+                certificateButton: "Lihat Sertifikat"
             }
         },
         "davinci-colorist": {
@@ -114,10 +114,10 @@
                     "Matching shots for greater visual consistency.",
                     "Refining the overall look of the footage."
                 ],
-                evidenceTitle: "Supporting Document",
-                evidenceText: "A course certificate or other supporting training document can be attached here when available.",
-                missingDocument: "No supporting document has been linked yet. Add the file path in training-details.js when ready.",
-                certificateButton: "View Training Document"
+                evidenceTitle: "Certificate Evidence",
+                evidenceText: "Official certificate issued by Blackmagic Design.",
+                missingDocument: "No certificate file has been linked yet.",
+                certificateButton: "View Certificate"
             },
             id: {
                 title: "Pelatihan Colorist DaVinci Resolve",
@@ -131,10 +131,10 @@
                     "Mencocokkan tampilan antar-shot agar lebih konsisten.",
                     "Menyempurnakan tampilan visual akhir footage."
                 ],
-                evidenceTitle: "Dokumen Pendukung",
-                evidenceText: "Sertifikat kursus atau dokumen pendukung pelatihan dapat ditambahkan di bagian ini ketika sudah tersedia.",
-                missingDocument: "Belum ada dokumen pendukung yang ditautkan. Tambahkan lokasi file pada training-details.js setelah siap.",
-                certificateButton: "Lihat Dokumen Pelatihan"
+                evidenceTitle: "Bukti Sertifikat",
+                evidenceText: "Sertifikat resmi yang diterbitkan oleh Blackmagic Design.",
+                missingDocument: "File sertifikat belum ditautkan.",
+                certificateButton: "Lihat Sertifikat"
             }
         }
     };
